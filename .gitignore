@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+.wrangler/
+
+# local env
+.env
+.env.local
+.env.*.local
+
+# editor/runtime noise
+.claude/
+nul
+*.log

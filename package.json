@@ -1,0 +1,26 @@
+{
+  "name": "xora-admin",
+  "version": "1.0.0",
+  "description": "Xora Social Admin Dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "eslint": "^8.57.0",
+    "eslint-plugin-promise": "^6.1.1",
+    "eslint-plugin-react": "^7.36.1",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-unused-imports": "^3.2.0",
+    "http-proxy-middleware": "^3.0.5",
+    "vite": "^7.3.1"
+  }
+}
