@@ -17,7 +17,20 @@ npm run dev
 
 ## Screenshots
 
-Add screenshots in `assets/screenshots/` and reference them here for GitHub presentation.
+### Login
+![Admin Login](assets/screenshots/admin1.PNG)
+
+### Dashboard
+![Admin Dashboard](assets/screenshots/admin2.PNG)
+
+### Moderation And Management
+![Admin Management](assets/screenshots/admin3.PNG)
+
+### Analytics
+![Admin Analytics](assets/screenshots/admin4.PNG)
+
+### Additional View
+![Admin View](assets/screenshots/admin6.PNG)
 
 ## Notes
 
